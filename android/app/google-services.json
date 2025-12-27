@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "590708991826",
+    "project_id": "python-app-6d7f9",
+    "storage_bucket": "python-app-6d7f9.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:590708991826:android:8deffa4ee08b9b817f3c8b",
+        "android_client_info": {
+          "package_name": "com.example.connect_api"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHTgssrJ-t5LaGAOBpKtlDshJQqaN4vG0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
